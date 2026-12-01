@@ -6,8 +6,9 @@ I build practical software with Python and the web, and I'm growing into cloud e
 Currently looking for **software or cloud engineering co-op / internship** opportunities.
 
 - 🎓 B.Sc. Computer Science (in progress), University of Manitoba
-- 🚀 Just shipped: [PDF Q&A](https://github.com/omdkpatel810-ops/pdf-qa-rag), which answers questions from your PDFs with page citations using a local AI model, [Afterimage](https://github.com/omdkpatel810-ops/afterimage), which finds the photos an iPhone backup still remembers, and [Mini BERT](https://github.com/omdkpatel810-ops/mini-bert), a BERT built from scratch in PyTorch
-- 🔭 Next up: [21 Azure cloud engineering projects](#%EF%B8%8F-azure-cloud-projects-202627), starting with Guardrails, a governed Azure landing zone in Terraform
+- 🚀 Just built: my first three [Azure cloud projects](#%EF%B8%8F-azure-cloud-projects-202627), in Terraform with tests and CI: [Guardrails](https://github.com/omdkpatel810-ops/azure-guardrails), a governed landing zone, [OneView](https://github.com/omdkpatel810-ops/azure-oneview), Azure Arc patching and compliance, and [LoanLens](https://github.com/omdkpatel810-ops/azure-loanlens), AI mortgage document intake
+- 📦 Before that: [PDF Q&A](https://github.com/omdkpatel810-ops/pdf-qa-rag), which answers questions from your PDFs with page citations using a local AI model, [Afterimage](https://github.com/omdkpatel810-ops/afterimage), which finds the photos an iPhone backup still remembers, and [Mini BERT](https://github.com/omdkpatel810-ops/mini-bert), a BERT built from scratch in PyTorch
+- 🔭 Now building: the rest of the 21 Azure projects, next SafeShip, canary releases with automatic rollback
 - 🌱 Learning: Azure, Terraform, data structures & algorithms, SQL, LLM and RAG apps
 - 🗣️ Bilingual: English & French
 - 💼 Before CS: led teams as a retail shift supervisor and worked in a French-language mortgage department, so I bring ownership, clear communication and customer focus to engineering teams
@@ -47,16 +48,16 @@ Built one at a time, each going public when it ships.
 
 ## ☁️ Azure cloud projects 2026–27
 
-Twenty-one cloud engineering projects, one for each Azure product category, built in this order. Each is built with Terraform and GitHub Actions, and ships with security, monitoring, cost controls and a tested recovery plan.
+Twenty-one cloud engineering projects, one for each Azure product category, built in this order. Each is built with Terraform and GitHub Actions, and ships with security, monitoring, cost controls and a tested recovery plan. "Tested offline" means every test and drill runs against local stand-ins for Azure; deploying to a real subscription comes next.
 
 | # | Project | What it builds | Status |
 |---|---|---|---|
-| 1 | Guardrails | Governed landing zone: policy as code, environment vending, FinOps dashboard | 🟡 In progress |
-| 2 | OneView | Azure Arc patching and compliance for branch servers and a second cloud | ⚪ Planned |
-| 3 | LoanLens | AI mortgage document intake: Document Intelligence, event-driven, Canada-only data | ⚪ Planned |
-| 4 | SafeShip | Canary releases with automatic rollback and DORA metrics | ⚪ Planned |
-| 5 | Paved Road | Self-service developer platform on AKS with GitOps | ⚪ Planned |
-| 6 | SOC in a Box | Sentinel detection and automated response, fed by a honeypot | ⚪ Planned |
+| 1 | [Guardrails](https://github.com/omdkpatel810-ops/azure-guardrails) | Governed landing zone: policy as code, environment vending, FinOps dashboard | ✅ Built, tested offline |
+| 2 | [OneView](https://github.com/omdkpatel810-ops/azure-oneview) | Azure Arc patching and compliance for branch servers and a second cloud | ✅ Built, tested offline |
+| 3 | [LoanLens](https://github.com/omdkpatel810-ops/azure-loanlens) | AI mortgage document intake: Document Intelligence, event-driven, Canada-only data | ✅ Built, tested offline |
+| 4 | SafeShip | Canary releases with automatic rollback and DORA metrics | 🟡 In progress |
+| 5 | Paved Road | Self-service developer platform on AKS with GitOps | 🟡 In progress |
+| 6 | SOC in a Box | Sentinel detection and automated response, fed by a honeypot | 🟡 In progress |
 | 7 | BranchNet | Hub-and-spoke network with VPNs and firewall segmentation for 30 stores | ⚪ Planned |
 | 8 | AccessFlow | Automatic joiner, mover and leaver accounts with Entra ID and Graph | ⚪ Planned |
 | 9 | VaultLine | Ransomware-resilient file shares and immutable backups | ⚪ Planned |
