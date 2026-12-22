@@ -6,9 +6,9 @@ I build practical software with Python and the web, and I'm growing into cloud e
 Currently looking for **software or cloud engineering co-op / internship** opportunities.
 
 - 🎓 B.Sc. Computer Science (in progress), University of Manitoba
-- 🚀 Built so far: 12 of my 21 [Azure cloud projects](#%EF%B8%8F-azure-cloud-projects-202627), each in Terraform with tests, CI and a drill that measures the result. Public now: [Guardrails](https://github.com/omdkpatel810-ops/azure-guardrails), a governed landing zone, [OneView](https://github.com/omdkpatel810-ops/azure-oneview), Azure Arc patching and compliance, and [LoanLens](https://github.com/omdkpatel810-ops/azure-loanlens), AI mortgage document intake. The other nine go public as each one ships
+- 🚀 Built so far: 14 of my 21 [Azure cloud projects](#%EF%B8%8F-azure-cloud-projects-202627), each in Terraform with tests, CI and a drill that measures the result. Public now: [Guardrails](https://github.com/omdkpatel810-ops/azure-guardrails), a governed landing zone, [OneView](https://github.com/omdkpatel810-ops/azure-oneview), Azure Arc patching and compliance, and [LoanLens](https://github.com/omdkpatel810-ops/azure-loanlens), AI mortgage document intake. The other eleven go public as each one ships
 - 📦 Before that: [PDF Q&A](https://github.com/omdkpatel810-ops/pdf-qa-rag), which answers questions from your PDFs with page citations using a local AI model, [Afterimage](https://github.com/omdkpatel810-ops/afterimage), which finds the photos an iPhone backup still remembers, and [Mini BERT](https://github.com/omdkpatel810-ops/mini-bert), a BERT built from scratch in PyTorch
-- 🔭 Next: ShiftDesk, Azure Virtual Desktop for seasonal call-centre agents, then the last eight Azure projects by May 2027, and after that deploying all 21 to a real Azure subscription
+- 🔭 Next: ShiftSight, streaming sales analytics for a retail chain, then the last six Azure projects by May 2027 and deploying all 21 to a real Azure subscription. After that, an AI engineering plan: eight projects from cleaning messy data to a production ML service
 - 🌱 Learning: Azure, Terraform, data structures & algorithms, SQL, LLM and RAG apps
 - 🗣️ Bilingual: English & French
 - 💼 Before CS: led teams as a retail shift supervisor and worked in a French-language mortgage department, so I bring ownership, clear communication and customer focus to engineering teams
@@ -64,8 +64,8 @@ Twenty-one cloud engineering projects, one for each Azure product category, buil
 | 10 | LiftOff | Moving a Windows Server 2016 app to Azure with near-zero downtime · under 5 s without new orders at cutover, none lost | 🔒 Built, tested offline |
 | 11 | OnSale | Ticketing backend that survives on-sale spikes without overselling · 20,000 fans for 4,000 seats, 0 sold twice | 🔒 Built, tested offline |
 | 12 | OrderLink | Event-driven integration between a store, accounting and a warehouse · Black Friday's 9,000 orders under faults, none lost or doubled | 🔒 Built, tested offline |
-| 13 | ShiftDesk | Azure Virtual Desktop for seasonal call-centre agents | 🔜 Next |
-| 14 | PR Preview | A full, self-deleting environment for every pull request | ⚪ Planned |
+| 13 | ShiftDesk | Azure Virtual Desktop for seasonal call-centre agents · the 8 a.m. rush: 95% of agents at a desktop within 31 s, 7.5¢ an agent-hour | 🔒 Built, tested offline |
+| 14 | PR Preview | A full, self-deleting environment for every pull request · four modelled weeks: every pull request that wanted a preview got one, about 49¢ each; a slow change failed its load test | 🔒 Built, tested offline |
 | 15 | ShiftSight | Streaming sales analytics and staffing forecasts for a retail chain | ⚪ Planned |
 | 16 | SpotForge | Overnight text recognition of scanned records on Spot VMs | ⚪ Planned |
 | 17 | ColdChain Watch | IoT temperature monitoring for food and medicine | ⚪ Planned |
